@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking Confirmation | WanderSuite</title>
+  <style>
+    body { font-family: 'Poppins', sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+    .container { max-width: 700px; margin: 60px auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; }
+    h2 { color: #27ae60; }
+    .details { text-align: left; margin-top: 20px; line-height: 1.8; font-size: 16px; }
+    button { margin-top: 25px; background: #edae49; color: white; padding: 12px 20px; border: none; border-radius: 8px; cursor: pointer; transition: 0.3s; font-size: 16px; }
+    button:hover { background: #d99730; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🎉 Booking Confirmed!</h2>
+    <p>Thank you for choosing <b>WanderSuite</b>. Here are your trip details:</p>
+
+    <div class="details" id="details"></div>
+
+    <button id="goHome">Go to Home Page</button>
+  </div>
+
+  <script>
+    const booking = JSON.parse(localStorage.getItem("booking"));
+
+    if (booking) {
+      document.getElementById("details").innerHTML = `
+        <strong>Full Name:</strong> ${booking.name}<br>
+        <strong>Email:</strong> ${booking.email}<br>
+        <strong>Phone:</strong> ${booking.phone}<br>
+        <strong>Package:</strong> ${booking.package}<br>
+        <strong>Price:</strong> $${booking.price}<br>
+        <strong>Destination:</strong> ${booking.destination}<br>
+        <strong>Departure Date:</strong> ${booking.departure}<br>
+        <strong>Return Date:</strong> ${booking.returnDate}<br>
+        <strong>Travelers:</strong> ${booking.travelers}<br>
+        <strong>Travel Class:</strong> ${booking.travelClass}<br>
+        <strong>Payment Method:</strong> ${booking.payment}<br>
+        <strong>Special Requests:</strong> ${booking.requests || "None"}<br>
+        <strong>Booking Date:</strong> ${booking.date}
+      `;
+    } else {
+      document.getElementById("details").innerHTML = "<p>No booking found. Please make a booking first.</p>";
+    }
+
+    document.getElementById("goHome").addEventListener("click", () => {
+      // Keep booking in localStorage so "My Bookings" button still works
+      window.location.href = "index2.html"; // corrected homepage name
+    });
+  </script>
+</body>
+</html>

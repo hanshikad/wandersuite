@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> project</title>
+    <link href="https://fonts.googleapis.com/css2?family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+    <script src="https://kit.fontawesome.com/0f62a8b149.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <div class="right-section">
+    Wander<span>Suite</span>
+  </div>
+
+  <!-- Nav links -->
+  <nav class="center">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#review">Review</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="mybookings.html" id="myBookingsBtn" style="display:none;">My Bookings</a></li>
+    </ul>
+  </nav>
+
+  <!-- Search bar -->
+  <div class="left-section">
+    <form class="searchbar" id="navbarSearch">
+      <input type="search" placeholder="Search destination" id="navbarInput">
+    </form>
+  </div>
+</header>
+
+<section id="home">
+  <div class="text">
+    <h1>Welcome To WanderSuite</h1>
+    <form class="input__group" id="searchForm">
+      <div class="field">
+        <span><i class="ri-map-2-fill bgicon"></i></span>
+        <input type="text" id="where" placeholder="Where are you going?" />
+      </div>
+      <div class="field">
+        <span><i class="ri-map-pin-2-fill bgicon"></i></span>
+        <input type="text" id="location" placeholder="Location" />
+      </div>
+      <div class="field">
+        <span><i class="ri-list-ordered-2 bgicon"></i></span>
+        <input type="text" id="tourtype" placeholder="Tour type" />
+      </div>
+      <button type="submit" class="btn">Search</button>
+    </form>
+  </div>
+</section>
+
+<section class="section__container feature__container" id="services">
+  <div class="feature__card">
+    <img src="feature-1.png" alt="feature" />
+    <div>
+      <h4>Best Destinations</h4>
+      <p>Discover the most breathtaking places around the globe.</p>
+    </div>
+  </div>
+  <div class="feature__card">
+    <img src="feature-2.png" alt="feature" />
+    <div>
+      <h4>Best Price Guaranteed</h4>
+      <p>Enjoy unbeatable prices on every trip you book.</p>
+    </div>
+  </div>
+  <div class="feature__card">
+    <img src="feature-3.png" alt="feature" />
+    <div>
+      <h4>Instant Booking</h4>
+      <p>Secure your dream vacation with just a click.</p>
+    </div>
+  </div>
+</section>
+
+<section class="topdestination">
+  <div>
+    <h1>Top Destination</h1>
+    <p>Find out what are the best destinations in the world </p>
+  </div>
+</section>
+
+<div class="gallerypics" id="gallery">
+  <div>
+    <img src="switzerland.jpg" alt="switzerlandimg">
+  </div>
+  <div>
+    <img src="amsterdam.jpg" alt="amsterdamimg">
+  </div>
+  <div>
+    <img src="italy.jpg" alt="italyimg">
+  </div>
+  <a href="learnmore.html" class="btn learn-more">Learn More</a>
+</div>
+
+<div class="discount">
+  <h1>GET 36% DISCOUNT</h1>
+  <p>By Joining Us Before September</p>
+
+  <button type="button" class="login" id="joinBtn">Join Now</button>
+
+  <form class="form-box" id="signupForm">
+    <h2>Sign Up</h2>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="password" placeholder="Create Password" required>
+    <button type="submit" class="login">Sign Up</button>
+    <p class="alt-option">Already registered? <a href="#" id="showLogin">Log in</a></p>
+  </form>
+
+  <form class="form-box" id="loginForm">
+    <h2>Log In</h2>
+    <input type="email" placeholder="Email Address" required>
+    <input type="password" placeholder="Password" required>
+    <button type="submit" class="login">Log In</button>
+    <p class="alt-option">Don’t have an account? <a href="#" id="showSignup">Sign up</a></p>
+  </form>
+</div>
+
+<div class="featured_packages">
+  <h1>Featured Packages</h1>
+  <p>We will help you find the trip that's perfect for you!</p>
+  <section class="packages" id="packages">
+    <div class="card">
+      <img src="thailand.jpg" alt="Thailand Tour">
+      <h3>Thailand City Tour</h3>
+      <p>Explore the vibrant culture and stunning landscapes of Thailand's bustling cities.</p>
+      <div class="card-footer">
+        <button class="btn">Book Now</button>
+        <span class="price">$130</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="laos.jpg" alt="Laos Tour">
+      <h3>Laos City Tour</h3>
+      <p>Immerse yourself in the rich culture and stunning landscapes of Laos.</p>
+      <div class="card-footer">
+        <button class="btn">Book Now</button>
+        <span class="price">$150</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="singapore.jpg" alt="Singapore Tour">
+      <h3>Singapore City Tour</h3>
+      <p>Experience the vibrant blend of culture, cuisine, and cutting-edge architecture.</p>
+      <div class="card-footer">
+        <button class="btn">Book Now</button>
+        <span class="price">$110</span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="clients_review" id="review">
+  <div>
+    <h1>Client Reviews</h1>
+    <p>We have many happy customers who booked holidays with us</p>
+  </div>
+</section>
+
+<div class="reviews">
+  <div class="review-card">
+    <img src="sal.jpg" alt="Salman & Katrina">
+    <h1>Salman & Katrina</h1>
+    <h2>Adventure with a Dabangg Twist!</h2>
+    <p>
+      With <strong>WanderSuite</strong>, our trips had more action than a Salman blockbuster and more glamour than a Katrina dance number!
+    </p>
+  </div>
+
+  <div class="review-card">
+    <img src="hayat.jpg" alt="Hayat & Murat">
+    <h1>Hayat & Murat</h1>
+    <h2>Romance in Every Destination!</h2>
+    <p>
+      Every trip with <strong>WanderSuite</strong> feels like a Turkish drama — dreamy sunsets, cozy cafés, and just the right amount of chaos to keep love alive!
+    </p>
+  </div>
+
+  <div class="review-card">
+    <img src="virat.jpg" alt="Virat & Anushka">
+    <h1>Virat & Anushka</h1>
+    <h2>Power Couple, Powered Journeys!</h2>
+    <p>
+      Thanks to <strong>WanderSuite</strong>, our travel innings are always smooth and stylish — zero chances of being ‘caught out’!
+    </p>
+  </div>
+  <a href="learnmore.html" class="btn learn-more">Learn More</a>
+</div>
+
+<section id="contact">
+<footer class="contact">
+  <h1>Contact</h1>
+  <ul class="quick-links">
+    <li><a href="#home">Quick Lists</a></li>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#review">Review</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="names">
+    <div class="partner">
+      <ul>
+        <li><strong>WanderSuite</strong></li>
+        <li>Your trusted partner in exploring the world.</li>
+      </ul>
+    </div>
+    <h3>Project by Hanshika Dhiman & Preeti</h3>
+  </div>
+</footer>
+</section>
+
+<script src="script1.js"></script>
+
+<!-- MY BOOKINGS SCRIPT -->
+<script>
+// Show "My Bookings" button if bookings exist
+function showMyBookingsButton() {
+  let bookingData = JSON.parse(localStorage.getItem("bookingData")) || [];
+  const myBtn = document.getElementById("myBookingsBtn");
+  if (bookingData.length > 0 && myBtn) {
+    myBtn.style.display = "inline-block";
+  }
+}
+
+// Show button on page load
+document.addEventListener("DOMContentLoaded", showMyBookingsButton);
+
+// Add event listeners to all "Book Now" buttons
+document.querySelectorAll(".card .btn").forEach(button => {
+  button.addEventListener("click", function() {
+    const card = this.closest(".card");
+    const packageName = card.querySelector("h3").innerText.trim();
+    const priceText = card.querySelector(".price").innerText.replace("$", "").trim();
+
+    // Save booking info for "My Bookings"
+    let bookingData = JSON.parse(localStorage.getItem("bookingData")) || [];
+    bookingData.push({ packageName, price: priceText, date: new Date().toLocaleDateString() });
+    localStorage.setItem("bookingData", JSON.stringify(bookingData));
+
+    showMyBookingsButton();
+
+    // Redirect to booking page (bookng.html) with query parameters
+    alert(`${packageName} has been added to your bookings! Redirecting to booking page...`);
+    const encodedPackage = encodeURIComponent(packageName);
+    const encodedPrice = encodeURIComponent(priceText);
+    window.location.href = `bookng.html?package=${encodedPackage}&price=${encodedPrice}`;
+  });
+});
+</script>
+
+</body>
+</html>
