@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn More - WanderSuite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Istok+Web:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Istok Web', sans-serif; background: #f9f9f9; margin:0; color:#333;}
+    .learnmore-header {background: linear-gradient(135deg,#007bff,#00c6ff); color:white; text-align:center; padding:80px 20px;}
+    .learnmore-header h1 {font-size:2.8rem; margin-bottom:15px;}
+    .learnmore-header p {font-size:1.1rem; max-width:700px; margin:0 auto; line-height:1.7; opacity:0.95;}
+    .concept-section {max-width:1000px;margin:70px auto;background:white;border-radius:15px;box-shadow:0 6px 20px rgba(0,0,0,0.08);padding:50px;text-align:center;}
+    .concept-section h2 {font-size:2rem; margin-bottom:15px; color:#0056d1;}
+    .concept-section p {font-size:1rem;color:#555; line-height:1.8; max-width:800px; margin:0 auto;}
+    .concept-features {display:flex; justify-content:space-around; margin-top:40px; flex-wrap:wrap;}
+    .feature-box {background:#f3f7ff; border-radius:12px; padding:25px; width:280px; margin:15px; text-align:center; transition: transform 0.3s ease, box-shadow 0.3s ease;}
+    .feature-box:hover {transform: translateY(-5px); box-shadow:0 8px 20px rgba(0,0,0,0.15);}
+    .feature-box i {font-size:2rem; color:#007bff; margin-bottom:10px;}
+    .feature-box h4 {margin-bottom:8px;}
+    .package-details {max-width:1000px; margin:70px auto; background:white; border-radius:15px; box-shadow:0 6px 20px rgba(0,0,0,0.08); padding:40px;}
+    .package-details img {width:100%; border-radius:15px; margin-bottom:20px;}
+    .package-details h2 {color:#333; font-size:1.8rem; margin-bottom:15px;}
+    .package-details p {color:#555; line-height:1.7;}
+    .package-details ul {list-style:none; padding:0; margin:20px 0;}
+    .package-details ul li {padding:8px 0;}
+    .book-btn {display:inline-block; padding:12px 28px; background: linear-gradient(135deg,#007bff,#00c6ff); color:white; font-weight:600; border-radius:40px; text-decoration:none; transition:all 0.3s ease; box-shadow:0 4px 12px rgba(0,0,0,0.2); margin-top:20px; cursor:pointer;}
+    .book-btn:hover {background: linear-gradient(135deg,#0056d1,#00a3e1); transform: translateY(-3px);}
+    footer {text-align:center; padding:20px; background:#111; color:white; font-size:0.9rem; margin-top:50px;}
+  </style>
+</head>
+<body>
+
+  <div class="learnmore-header">
+    <h1>Learn More About WanderSuite</h1>
+    <p>Travel is about creating timeless memories and discovering your inner explorer.</p>
+  </div>
+
+  <section class="concept-section">
+    <h2>Our Concept</h2>
+    <p>We curate personalized experiences that balance adventure, comfort, and culture. Every journey is effortless and extraordinary.</p>
+    <div class="concept-features">
+      <div class="feature-box">
+        <i class="ri-earth-fill"></i>
+        <h4>Global Destinations</h4>
+        <p>Explore 50+ countries with handpicked tours and local guides.</p>
+      </div>
+      <div class="feature-box">
+        <i class="ri-hand-heart-line"></i>
+        <h4>Personalized Care</h4>
+        <p>Trips customized based on your preferences and comfort.</p>
+      </div>
+      <div class="feature-box">
+        <i class="ri-hotel-line"></i>
+        <h4>Luxury & Comfort</h4>
+        <p>Stay at premium hotels and resorts with top-tier amenities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages Section -->
+  <section class="package-details">
+    <img src="thailand.jpg" alt="Thailand City Tour">
+    <h2>Featured Package: Thailand City Tour - $130</h2>
+    <p>Experience Bangkok, Phuket, and Chiang Mai with guided tours and local cuisine.</p>
+    <ul>
+      <li>✅ 6 Nights / 7 Days in premium resorts</li>
+      <li>✅ Private guided tours & transfers</li>
+      <li>✅ Local cuisine experiences</li>
+      <li>✅ Cultural performances & spa sessions</li>
+    </ul>
+    <a class="book-btn" href="bookng.html?package=Thailand%20City%20Tour&price=130">Book This Trip</a>
+  </section>
+
+  <section class="package-details">
+    <img src="laos.jpg" alt="Laos City Tour">
+    <h2>Featured Package: Laos City Tour - $150</h2>
+    <p>Immerse yourself in the rich culture and stunning landscapes of Laos.</p>
+    <ul>
+      <li>✅ 5 Nights / 6 Days in premium resorts</li>
+      <li>✅ Private guided tours & transfers</li>
+      <li>✅ Local cuisine experiences</li>
+      <li>✅ Cultural performances & spa sessions</li>
+    </ul>
+    <a class="book-btn" href="bookng.html?package=Laos%20City%20Tour&price=150">Book This Trip</a>
+  </section>
+
+  <section class="package-details">
+    <img src="singapore.jpg" alt="Singapore City Tour">
+    <h2>Featured Package: Singapore City Tour - $110</h2>
+    <p>Experience the vibrant blend of culture, cuisine, and cutting-edge architecture.</p>
+    <ul>
+      <li>✅ 4 Nights / 5 Days in premium hotels</li>
+      <li>✅ Guided city tours & transfers</li>
+      <li>✅ Culinary experiences</li>
+      <li>✅ Cultural performances & attractions</li>
+    </ul>
+    <a class="book-btn" href="bookng.html?package=Singapore%20City%20Tour&price=110">Book This Trip</a>
+  </section>
+
+  <footer>
+    © 2025 WanderSuite | Designed by Hanshika & Preeti
+  </footer>
+
+</body>
+</html>
